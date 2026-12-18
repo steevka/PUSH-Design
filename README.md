@@ -61,6 +61,7 @@ src/
       yardeni-research.tsx  # case study: metadata + default-export Body
       yardeni-quicktakes.tsx
       zion-law.tsx
+      rah-rah-ice-cream.tsx
   lib/
     works.ts                # re-export shim for components
 public/

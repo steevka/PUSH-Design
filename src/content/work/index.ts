@@ -7,6 +7,8 @@ import { metadata as quicktakesMeta } from "./yardeni-quicktakes";
 import QuicktakesBody from "./yardeni-quicktakes";
 import { metadata as zionMeta } from "./zion-law";
 import ZionBody from "./zion-law";
+import { metadata as rahRahMeta } from "./rah-rah-ice-cream";
+import RahRahBody from "./rah-rah-ice-cream";
 
 interface WorkEntry {
   metadata: WorkMetadata;
@@ -17,6 +19,7 @@ const entries: WorkEntry[] = [
   { metadata: yardeniMeta, Body: YardeniBody },
   { metadata: quicktakesMeta, Body: QuicktakesBody },
   { metadata: zionMeta, Body: ZionBody },
+  { metadata: rahRahMeta, Body: RahRahBody },
 ];
 
 export const works: WorkMetadata[] = entries.map((e) => e.metadata);
